@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestor de Contraseñas</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <h1>🔐 Gestor de Contraseñas (simulado)</h1>
+
+  <div class="card">
+    <h3>Clave de seguridad única (máster)</h3>
+    <div class="banner" id="masterBanner">
+      <div style="font-weight:bold; font-size:1.1rem">Tu clave maestra:</div>
+      <div id="masterKeyText" class="master-text"></div>
+      <div class="top-row">
+        <button class="btn-small btn-copy" id="copyMasterBtn">Copiar clave</button>
+        <button class="btn-small btn-lock" id="lockBtn">Bloquear</button>
+        <input id="unlockInput" class="grow" placeholder="Ingresa la clave para desbloquear" />
+        <button class="btn-small" id="unlockBtn">Desbloquear</button>
+      </div>
+      <div class="muted">Necesitarás esta clave para ver las contraseñas guardadas.</div>
+    </div>
+
+    <h3>Agregar nueva contraseña</h3>
+    <input id="site" type="text" placeholder="Sitio web o app" />
+    <input id="username" type="text" placeholder="Usuario" />
+    <input id="password" type="text" placeholder="Contraseña" />
+    <button onclick="addPassword()">Guardar</button>
+  </div>
+
+  <div class="card">
+    <h3>Mis contraseñas</h3>
+    <div id="list"></div>
+  </div>
+
+  <script src="src/main.js"></script>
+</body>
+</html>
